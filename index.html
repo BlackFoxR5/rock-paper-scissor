@@ -4,13 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>rps</title>
+    <link rel="shortcut icon" href="up.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+    <script src="source.js" defer></script>
 </head>
 <body>
-    <script src="source.js" defer></script>
-    <button id="rock">Rock</button>
-    <button id="paper">Paper</button>
-    <button id="scissors">Scissors</button>
-    <br><br>
-    <div id="results" style="border: 2px solid black; height: 100px; width: 150px;"><p>RESULTS</p></div>
+    <h1>Rock Paper Scissors</h1>
+
+    <div class="scoreboard">
+        <h2 class="font">Round: <span id="round-count">0</span>/5</h2>
+        <p class="font">Player: <span id="player-score">0</span></p>
+        <p class="font">Computer: <span id="computer-score">0</span></p>
+    </div>
+
+    <div class="selection">
+        <button class="rock" value="rock">
+            <img src="rock.png" alt="rock" class="box">
+        </button>
+        
+        <button class="paper" value="paper">
+            <img src="paper.png" alt="paper" class="box">
+        </button>
+        
+        <button class="scissors" value="scissors">
+            <img src="scissors.png" alt="scissors" class="box">
+        </button>
+    </div>
+
+    <div id="results">
+        <p id="user-result"></p>
+        <p id="computer-result"></p>
+        <h3 id="round-result"></h3>
+        <h2 id="game-result"></h2>
+    </div>
+
+    <button id="restart" hidden>Play Again</button>
 </body>
 </html>
